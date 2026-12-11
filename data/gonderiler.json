@@ -484,5 +484,29 @@
     "begeni": 5900,
     "yeniden": 1380,
     "alinti": "s02-030"
+  },
+  {
+    "id": "s02-036",
+    "hesap": "akbaba",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 23:48",
+    "metin": "3️⃣ 2️⃣ 1️⃣ 🔭\n[nakarattan önceki geri sayımda parmaklarını tek tek indiriyor, refleksle gözünü tüfeğin dürbününe dayıyor. Nakarat patlayınca ortada hedef olmadığını görüp dürbünü indiriyor; omuz silkiyor, metal parmağıyla Agent'ının sesini iki çentik açıyor] 🍒🦅",
+    "yanit_to": "s02-030",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 154,
+    "yeniden": 18
+  },
+  {
+    "id": "s02-037",
+    "hesap": "aldaci",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 23:55",
+    "metin": "Dört kere dinlemişsin, düşmanı tanımak için. Ben bir kere dinledim. \"Üç, iki, bir\" kısmı kafama takıldı. Benim işimde ondan sonra ışıklar gerçekten yanar.\n\"Bu gece hesap yok\" diyorlar. Hesap her zaman var. Bazen sadece geç gelir.\nKapışma olursa sahne sizin, kapı benim. Bardak atan nakaratı sokakta dinler.",
+    "yanit_to": "s02-035",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 590,
+    "yeniden": 74
   }
 ]
