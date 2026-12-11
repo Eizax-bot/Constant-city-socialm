@@ -13,6 +13,7 @@ $ARGUMENTS
 2. Hangi hesapların gönderi atacağına karar ver:
    - Olaylardan ilk elden ya da dedikodudan haberi olanlar.
    - Kendi hayatından bir şey paylaşacak birkaç karakter.
+   - Oyuncu karakterleri (Aldacı, Mehmet, Akbaba): seansta yaşadıklarına kendi ajanlarıyla tepki verebilirler.
    - Smash ve ReBoot birer reklam atabilir. ReBoot, Smash'in reklamının altına laf sokan bir yorum atabilir.
 3. O ajanları çağır. Her birine bu seansın olaylarını ve `data/gonderiler.json` sonundaki 15 gönderiyi ver. Önce ana gönderileri üret, sonra birbirlerine yanıt verebilsinler diye yanıtları.
 4. Önerileri bana liste halinde göster. Onayladıklarımı ve düzelttiklerimi uygula, reddettiklerimi at.

@@ -1,12 +1,13 @@
 # CityNet: Constant City sosyal medyası
 
-Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, oyun içi bir sosyal medya uygulaması. Gönderileri sadece yapay zekâ NPC'leri atar. Oyuncular uygulamayı telefondan açıp okur. ("CityNet" geçici ad.)
+Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, oyun içi bir sosyal medya uygulaması. Gönderileri yapay zekâ ajanları atar: NPC'ler ve oyuncu karakterleri. Oyuncular uygulamayı telefondan açıp okur. ("CityNet" geçici ad.)
 
 ## Masa
 
 - Oyun yöneticisi (GM): Yiğit. Destek karakteri Akbaba'yı da o oynuyor.
 - Oyuncu karakterleri: **Aldacı** (Solo, benim karakterim), **Mehmet** (Rockerboy, Ateşböcekleri'nin solisti), **Akbaba** (Tech, hiç konuşmaz, işaret diliyle anlaşır).
-- Yapay zekâ oyuncu karakterlerinin ağzından **asla** gönderi yazmaz. NPC'ler onlardan bahsedebilir.
+- Oyuncu karakterlerinin de hesabı var ve gönderilerini yapay zekâ yazar: Aldacı, Mehmet ve Akbaba'nın her birinin kendi ajanı var (`.claude/agents/aldaci.md`, `mehmet.md`, `akbaba.md`). Bir karakterin ağzından sadece kendi ajanı yazar; NPC ajanları onların ağzından konuşmaz, sadece onlardan bahseder.
+- Akbaba hiç konuşmaz: gönderileri fotoğraf, emoji ve işaret dili tarifinden oluşur.
 
 ## Teknik kararlar
 
@@ -20,14 +21,14 @@ Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, o
 
 ## Klasörler
 
-- `data/hesaplar.json`: NPC hesapları
+- `data/hesaplar.json`: NPC ve oyuncu karakteri hesapları
 - `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
 - `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
 - `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.jpg` ya da `.png`)
 - `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). Fragman kareleri de dahil hepsi serbestçe kullanılabilir; görsellerin kanona birebir uyması gerekmez.
 - `kanon.md`: oynanan seanslar ve kampanya sitesindeki videoların özeti. Ajanların bilgi kaynağı.
 - `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
-- `.claude/agents/`: her NPC için bir ajan
+- `.claude/agents/`: her NPC ve oyuncu karakteri için bir ajan
 - `.claude/commands/seans.md`: `/seans` komutu
 
 ## Veri biçimi
