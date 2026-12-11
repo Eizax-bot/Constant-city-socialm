@@ -1,0 +1,74 @@
+[
+  {
+    "id": "s01-001",
+    "hesap": "cc-haber",
+    "seans": 1,
+    "zaman": "Konser gecesi, 23:48",
+    "metin": "SON DAKİKA | Melda'nın barında Ateşböcekleri konseri sırasında dev ekran hacklendi. Ekranda ve hoparlörlerde \"BU PROTESTO SAHTE. HEPSİ PARA İÇİN.\" mesajı yayınlandı. Solistin kalabalığı sokağa çağırması ise bardakla karşılık buldu. Olay yerine gelen polis, sunucu odasında baygın bir güvenlik görevlisi buldu. Failin kimliği belirsiz.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": "Gritty 2045 cyberpunk dive bar at night, a huge LED screen behind a small stage glitching with corrupted static in red and black, overturned chairs and broken glass on the floor, six police officers in all-black tactical uniforms walking through the smoke, neon haze, press photo style, no text",
+    "begeni": 2418,
+    "yeniden": 903
+  },
+  {
+    "id": "s01-002",
+    "hesap": "davetsiz",
+    "seans": 1,
+    "zaman": "Konser gecesi, 23:59",
+    "metin": "Güzel parti bu arada.",
+    "yanit_to": "s01-001",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 7711,
+    "yeniden": 2650
+  },
+  {
+    "id": "s01-003",
+    "hesap": "melda",
+    "seans": 1,
+    "zaman": "Ertesi sabah, 09:12",
+    "metin": "Dünkü konserin hasar listesi: 1 dev ekran, 23 bardak, 4 sandalye, yerde sabahlayan 1 hayran. Kimin maaşından keseceğimi gayet iyi biliyorum.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 356,
+    "yeniden": 41
+  },
+  {
+    "id": "s01-004",
+    "hesap": "ayhan",
+    "seans": 1,
+    "zaman": "Ertesi sabah, 10:30",
+    "metin": "Ekran var, polis var, bardak var. Gitarist yok. Ben de o sahnedeydim ama. Neyse. Alıştık. 🙂",
+    "yanit_to": "s01-001",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 12,
+    "yeniden": 0
+  },
+  {
+    "id": "s01-005",
+    "hesap": "fil",
+    "seans": 1,
+    "zaman": "Ertesi gece, 22:05",
+    "metin": "Gençler, gürültü yapan çok olur. İşini sessiz bitiren az. Ben ikincileri ararım.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 88,
+    "yeniden": 9
+  },
+  {
+    "id": "s02-001",
+    "hesap": "piranalar",
+    "seans": 2,
+    "zaman": "Gece yarısı",
+    "metin": "Konteyner duvarı bizim tuvalimiz,\nsilsen de yazarız, budur kaderimiz.\nBir kardeş düştü, defterde adı,\nunutmaz Pirana, sorulur hesabı.",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 640,
+    "yeniden": 177
+  }
+]

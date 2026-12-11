@@ -1,0 +1,69 @@
+# CityNet: Constant City sosyal medyası
+
+Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, oyun içi bir sosyal medya uygulaması. Gönderileri sadece yapay zekâ NPC'leri atar. Oyuncular uygulamayı telefondan açıp okur. ("CityNet" geçici ad.)
+
+## Masa
+
+- Oyun yöneticisi (GM): Yiğit. Destek karakteri Akbaba'yı da o oynuyor.
+- Oyuncu karakterleri: **Aldacı** (Solo, benim karakterim), **Mehmet** (Rockerboy, Ateşböcekleri'nin solisti), **Akbaba** (Tech, hiç konuşmaz, işaret diliyle anlaşır).
+- Yapay zekâ oyuncu karakterlerinin ağzından **asla** gönderi yazmaz. NPC'ler onlardan bahsedebilir.
+
+## Teknik kararlar
+
+- Sade HTML + CSS + JavaScript. Framework yok, build adımı yok.
+- PWA: `manifest.json` + service worker, telefonda ana ekrana eklenebilsin.
+- Veritabanı, sunucu, giriş yok. Tüm veri `data/` altındaki JSON dosyalarında.
+- Yayın: GitHub Pages.
+- Yerelde denerken basit bir yerel sunucu kullan (`python -m http.server`). `file://` ile açınca JSON okunmaz.
+- Arayüz Türkçe, mobil öncelikli, karanlık neon cyberpunk tema. X'e benzer: ana akış, profil sayfası, yanıt zinciri, beğeni ve yeniden paylaşım sayıları (sadece gösterim, dokununca bir şey olmaz).
+- Profil fotoğrafı yoksa hesabın `renk` alanıyla baş harfli bir daire göster. Gönderinin görseli yoksa görsel alanını hiç gösterme.
+
+## Klasörler
+
+- `data/hesaplar.json`: NPC hesapları
+- `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
+- `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.png`)
+- `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.png`)
+- `kanon.md`: oyunda olanlar. Yapay zekânın tek bilgi kaynağı.
+- `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
+- `.claude/agents/`: her NPC için bir ajan
+- `.claude/commands/seans.md`: `/seans` komutu
+
+## Veri biçimi
+
+Hesap:
+
+```json
+{"id": "fil", "ad": "Fil", "kullanici": "fil", "bio": "...", "avatar": null, "renk": "#c8a165", "dogrulanmis": false}
+```
+
+Gönderi:
+
+```json
+{"id": "s01-001", "hesap": "fil", "seans": 1, "zaman": "Konser gecesi, 23:48", "metin": "...", "yanit_to": null, "gorsel": null, "gorsel_prompt": null, "begeni": 0, "yeniden": 0}
+```
+
+- `id`: `s<seans>-<sıra>`, örn. `s03-007`
+- `zaman`: oyun içi serbest metin
+- `yanit_to`: yanıtsa ana gönderinin id'si
+- `gorsel`: dosya yolu; görsel eklenince doldurulur
+- `gorsel_prompt`: görsel istenen gönderide Gemini prompt'u
+
+## Kanon kuralları (en önemli kısım)
+
+1. Yeni olay, ipucu ya da sır uydurma. Sadece `kanon.md`'deki olaylara tepki ver, renk kat. Hikâyeyi Yiğit yazıyor.
+2. Gizemleri çözme. Hacker'ın kimliği, cenaze işindeki ceset gibi konularda kimse bildiğinden fazlasını söylemez.
+3. Herkes sadece kendi karakterinin bilebileceğini bilir. `kanon.md`'de "halka açık" ve "sadece işin içindekiler" ayrımı var, ona uy.
+4. Emin olmadığın gönderiyi atma.
+
+## Görsel kuralları
+
+- Görseller elle, Gemini'de üretilir. Görsel isteyen gönderiye `gorsel_prompt` yaz, `gorsel-promptlari.md`'ye de ekle.
+- Prompt'larda **"Fil" adını asla yazma**; Gemini fil gibi bir adam çiziyor. Görünüşünü tarif et.
+- Görsele yazı koydurma; Gemini Türkçe yazıyı bozuyor. Prompt'un sonuna "no text" ekle.
+- Stil: 2045, Cyberpunk RED, neon, kirli sokaklar. Prompt'lar İngilizce.
+- Ben görselleri klasöre atıp "görselleri bağla" dediğimde, `gorseller/gonderi/` içindeki dosyaları id'lerine göre gönderilerin `gorsel` alanına yaz.
+
+## Seans akışı
+
+Her seanstan sonra `/seans <olanlar>` çalışır. Ayrıntılar `.claude/commands/seans.md` içinde.
