@@ -471,5 +471,18 @@
     "gorsel_prompt": null,
     "begeni": 520,
     "yeniden": 64
+  },
+  {
+    "id": "s02-035",
+    "hesap": "mehmet",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 23:40",
+    "metin": "ROCKERBOY'LAR KIZGIN MIIIII?!?! 😤🔥 EVEEET, KIZGINIZ!!! Bu şehir yanarken birinin bağırması lazım. Siz pistte dönerken o işi BİZ yapıyoruz!!! 🎸\n\nBir de \"Kalbimi hackle\" diyorsunuz... Kızlar, benim konserimde EKRANI hacklediler, faturası hâlâ maaşımdan kesiliyor (HANGİ MAAŞ?!). Hack romantik değil, hack PAHALI!!! 💸\n\nAyhan üç kere dinlemiş, HAİN!!! Ben sadece dört kere dinledim. Düşmanı tanımak için. 😤 ...Üç, iki, bir... SABAHA KADAAAR. Kafamdan çıkmıyor, NEFRET EDİYORUM!!! 😭\n\nNEON KİRAZ: aynı sahne, siz ve Ateşböcekleri, kim daha yüksek bağırıyor görelim. Pist mi kazanır, ROCK MU?!? KONSEEEEER!!! 🤘🔥",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 5900,
+    "yeniden": 1380,
+    "alinti": "s02-030"
   }
 ]

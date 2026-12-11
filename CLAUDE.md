@@ -52,6 +52,7 @@ Gönderi:
 - `gorsel`: dosya yolu; görsel eklenince doldurulur
 - `gorsel_prompt`: görsel istenen gönderide Gemini prompt'u
 - `ses` (isteğe bağlı): gönderide şarkı çalar çıkar. `{"dosya": "ses/<ad>.mp3", "ad": "Şarkı adı", "sure": "2:53"}`. Sanatçı adı hesabın adından gelir; farklıysa `"sanatci"` ekle.
+- `alinti` (isteğe bağlı): alıntılanan gönderinin id'si. X'teki alıntılı paylaşım gibi, o gönderi kartın içinde küçük bir kutu olarak görünür. Alıntı ayrı bir ana gönderidir, `yanit_to` boş kalır.
 
 ## Kanon kuralları (en önemli kısım)
 

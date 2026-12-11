@@ -137,6 +137,33 @@
     }
   });
 
+  /* ---------- alıntı ---------- */
+  // Alıntılanan gönderi kartın içinde küçük bir kutu olarak görünür (tek seviye).
+
+  function alintiHTML(id) {
+    var a = byId[id];
+    if (!a) return '<div class="quote quote-yok">Bu gönderi artık ağda yok.</div>';
+    var h = hesapAl(a.hesap);
+    var link = '#/' + encodeURIComponent(h.id);
+    var medya = '';
+    if (a.gorsel) {
+      medya += '<figure class="media"><img src="' + esc(a.gorsel) + '" alt="" loading="lazy" ' +
+        'onerror="this.parentNode.remove()"></figure>';
+    }
+    if (a.ses && a.ses.dosya) medya += calarHTML(a.ses, h);
+    return '' +
+      '<div class="quote" style="--c:' + esc(h.renk || '#888') + '">' +
+        '<a class="quote-head" href="' + link + '">' +
+          avatarHTML(h, 'sm') +
+          '<span class="name">' + esc(h.ad) + '</span>' +
+          (h.dogrulanmis ? TIK : '') +
+          '<span class="handle">@' + esc(h.kullanici) + '</span>' +
+        '</a>' +
+        '<p class="text quote-text">' + esc(a.metin) + '</p>' +
+        medya +
+      '</div>';
+  }
+
   function yanitSayisi(g) {
     var n = 0;
     for (var i = 0; i < gonderiler.length; i++) if (gonderiler[i].yanit_to === g.id) n++;
@@ -166,6 +193,7 @@
         'onerror="this.parentNode.remove()"></figure>';
     }
     if (g.ses && g.ses.dosya) gorsel += calarHTML(g.ses, h);
+    if (g.alinti) gorsel += alintiHTML(g.alinti);
 
     return '' +
       '<article class="' + cls + '" style="--c:' + esc(h.renk || '#888') + '" id="g-' + esc(g.id) + '">' +

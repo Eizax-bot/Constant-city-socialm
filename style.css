@@ -131,6 +131,25 @@ main {
 .media { margin: 10px 0 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--bg2); }
 .media img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; }
 
+/* ---------- alıntı ---------- */
+.quote {
+  margin: 10px 0 0; padding: 10px 12px 12px;
+  border: 1px solid var(--line); border-left: 3px solid var(--c);
+  border-radius: 12px;
+  background: rgba(6, 7, 13, .55);
+}
+.quote-yok { color: var(--muted); font: 13px var(--mono); border-left-color: var(--line); }
+.quote-head { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.quote-head .name { max-width: 50%; font-size: 14px; }
+.quote-head .handle { font-size: 13px; }
+.quote-head .tik { width: 15px; height: 15px; }
+.avatar-sm { width: 22px; height: 22px; box-shadow: 0 0 0 1px var(--bg), 0 0 0 2px var(--c), 0 0 8px var(--c); }
+.avatar-sm b { font-size: 11px; }
+.quote-text { margin-top: 6px; font-size: 14.5px; }
+.quote .player { margin-top: 8px; padding: 10px; }
+.quote .pl-btn { width: 40px; height: 40px; }
+.quote .pl-btn svg { width: 18px; height: 18px; }
+
 /* ---------- müzik çalar ---------- */
 .player {
   display: flex; align-items: center; gap: 12px;
