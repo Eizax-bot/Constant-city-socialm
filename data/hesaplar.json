@@ -10,8 +10,8 @@
   {"id": "joey", "ad": "Joey Jordioğlu", "kullanici": "joeyjordioglu", "bio": "Davul. Gerisini sorma.", "avatar": "gorseller/avatar/joey.jpg", "renk": "#e6e6e6", "dogrulanmis": true},
   {"id": "batu", "ad": "Batu Yabanoğlu", "kullanici": "batu.garaj", "bio": "Garaj benim, araba benim, fiyat benim.", "avatar": "gorseller/avatar/batu.jpg", "renk": "#c47a3a", "dogrulanmis": false},
   {"id": "caka", "ad": "Çaka Çüko", "kullanici": "cakacuko", "bio": "Direksiyon başında doğdum. 🏁", "avatar": "gorseller/avatar/caka.jpg", "renk": "#d93636", "dogrulanmis": false},
-  {"id": "smash", "ad": "SMASH!", "kullanici": "smash", "bio": "Constant City'nin nefesi. 💨", "avatar": null, "renk": "#ff3e9e", "dogrulanmis": true},
-  {"id": "reboot", "ad": "ReBoot", "kullanici": "reboot.cc", "bio": "Kafanızı sıfırlayın. Constant City Sağlık Kooperatifi.", "avatar": null, "renk": "#7de0c2", "dogrulanmis": true},
+  {"id": "smash", "ad": "SMASH!", "kullanici": "smash", "bio": "Constant City'nin nefesi. 💨", "avatar": "gorseller/avatar/smash.jpg", "renk": "#ff3e9e", "dogrulanmis": true},
+  {"id": "reboot", "ad": "ReBoot", "kullanici": "reboot.cc", "bio": "Kafanızı sıfırlayın. Constant City Sağlık Kooperatifi.", "avatar": "gorseller/avatar/reboot.jpg", "renk": "#7de0c2", "dogrulanmis": true},
   {"id": "aldaci", "ad": "Aldacı", "kullanici": "aldaci", "bio": "Solo. Krom kol, sağlam söz. İş bende.", "avatar": "gorseller/avatar/aldaci.jpg", "renk": "#5aa9ff", "dogrulanmis": false},
   {"id": "mehmet", "ad": "Mehmet", "kullanici": "mehmet_atesbocekleri", "bio": "Ateşböcekleri 🔥 solist | Herkesin bir hikâyesi var. Benimkini şehir ezberleyecek.", "avatar": "gorseller/avatar/mehmet.jpg", "renk": "#ffd23f", "dogrulanmis": true},
   {"id": "akbaba", "ad": "Akbaba", "kullanici": "akbaba", "bio": "🦅🔧🤟", "avatar": "gorseller/avatar/akbaba.jpg", "renk": "#9bbf6a", "dogrulanmis": false}

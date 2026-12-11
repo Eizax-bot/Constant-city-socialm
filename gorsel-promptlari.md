@@ -42,10 +42,4 @@ Square abstract avatar, a glitching empty silhouette made of corrupted pixels an
 
 Square minimal news channel emblem, glowing cyan broadcast signal icon over a dark cyberpunk city skyline, no text
 
-### smash
-
-Square glossy product logo shot of a sleek neon-pink inhaler puffing pink smoke shaped like a curly mustache, bright yellow and hot pink background, loud retro-futuristic commercial style, no text
-
-### reboot
-
-Square calm wellness logo, a soft mint-green circular reset symbol made of gentle mist over a pale teal gradient, peaceful clinic aesthetic in a cyberpunk city, no text
+Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi.
