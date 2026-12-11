@@ -1,8 +1,8 @@
 [
-  {"id": "fil", "ad": "Fil", "kullanici": "fil", "bio": "Söz senettir.", "avatar": null, "renk": "#c8a165", "dogrulanmis": false},
-  {"id": "piranalar", "ad": "PİRANALAR", "kullanici": "piranalar", "bio": "Sürüyle geliriz, kafiyeyle gideriz.", "avatar": null, "renk": "#3be8b0", "dogrulanmis": false},
-  {"id": "ayhan", "ad": "Ayhan", "kullanici": "ayhan_atesbocekleri", "bio": "Ateşböcekleri | gitar | evet, ben de gruptayım", "avatar": null, "renk": "#ff9f1c", "dogrulanmis": false},
-  {"id": "melda", "ad": "Melda", "kullanici": "melda.bar", "bio": "Barın sahibi. Kıran öder.", "avatar": null, "renk": "#ff3e88", "dogrulanmis": false},
+  {"id": "fil", "ad": "Fil", "kullanici": "fil", "bio": "Söz senettir.", "avatar": "gorseller/avatar/fil.jpg", "renk": "#c8a165", "dogrulanmis": false},
+  {"id": "piranalar", "ad": "PİRANALAR", "kullanici": "piranalar", "bio": "Sürüyle geliriz, kafiyeyle gideriz.", "avatar": "gorseller/avatar/piranalar.jpg", "renk": "#3be8b0", "dogrulanmis": false},
+  {"id": "ayhan", "ad": "Ayhan", "kullanici": "ayhan_atesbocekleri", "bio": "Ateşböcekleri | gitar | evet, ben de gruptayım", "avatar": "gorseller/avatar/ayhan.jpg", "renk": "#ff9f1c", "dogrulanmis": false},
+  {"id": "melda", "ad": "Melda", "kullanici": "melda.bar", "bio": "Barın sahibi. Kıran öder.", "avatar": "gorseller/avatar/melda.jpg", "renk": "#ff3e88", "dogrulanmis": false},
   {"id": "davetsiz", "ad": "Davetsiz", "kullanici": "davetsiz_misafir", "bio": "Partilere davetsiz gelirim.", "avatar": null, "renk": "#9d4edd", "dogrulanmis": false},
   {"id": "cc-haber", "ad": "Constant City Haber", "kullanici": "cc_haber", "bio": "Şehirden son dakika.", "avatar": null, "renk": "#00d1ff", "dogrulanmis": true}
 ]

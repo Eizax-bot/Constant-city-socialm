@@ -1,24 +1,18 @@
 # Gemini görsel prompt'ları
 
-Görseli Gemini'de üret, `gorseller/gonderi/<id>.png` olarak kaydet, sonra Claude Code'a "görselleri bağla" de.
+Önce `gorseller/sahne/` içindeki hazır karelere bak. Uyan yoksa görseli Gemini'de üret, `gorseller/gonderi/<id>.jpg` olarak kaydet, sonra Claude Code'a "görselleri bağla" de.
 
 ## Gönderi görselleri
 
-### s01-001 (CC Haber)
+### s01-001 (CC Haber): tamam
 
-Gritty 2045 cyberpunk dive bar at night, a huge LED screen behind a small stage glitching with corrupted static in red and black, overturned chairs and broken glass on the floor, six police officers in all-black tactical uniforms walking through the smoke, neon haze, press photo style, no text
+Konser gecesi karesi (`gorseller/sahne/konser-gecesi.jpg`) kullanıldı.
 
 ## Profil fotoğrafları
 
-`gorseller/avatar/<hesap-id>.png` olarak kaydet, kare olsun.
+Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, piranalar, cemil, balbocegi, joey, batu, caka, polis.
 
-### fil
-
-Square portrait of a tall heavyset man in his sixties, big glasses, curly gray hair, thick mustache, long brown coat over old-fashioned formal clothes, stern retired-soldier expression, dim neon-lit 2045 cyberpunk back room behind him, no text
-
-### piranalar
-
-Square emblem of a snarling piranha with sharp teeth, spray-painted graffiti style on a rusty metal container wall, neon green and black, no text
+Sadece bu ikisi eksik. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare olsun.
 
 ### davetsiz
 
@@ -27,7 +21,3 @@ Square abstract avatar, a glitching empty silhouette made of corrupted pixels an
 ### cc-haber
 
 Square minimal news channel emblem, glowing cyan broadcast signal icon over a dark cyberpunk city skyline, no text
-
-### melda ve ayhan
-
-Videolarda görünüyorlarsa o karelerden kırp. Yoksa görünüşlerine Yiğit'le karar verin.

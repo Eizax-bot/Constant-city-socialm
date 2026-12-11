@@ -22,8 +22,9 @@ Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, o
 
 - `data/hesaplar.json`: NPC hesapları
 - `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
-- `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.png`)
-- `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.png`)
+- `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, piranalar, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
+- `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.jpg` ya da `.png`)
+- `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). `mehmet-pirana-partisi.jpg` 3. bölüm fragmanından, henüz oynanmamış olabilir; kanonda yoksa kullanma.
 - `kanon.md`: oyunda olanlar. Yapay zekânın tek bilgi kaynağı.
 - `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
 - `.claude/agents/`: her NPC için bir ajan
@@ -58,7 +59,8 @@ Gönderi:
 
 ## Görsel kuralları
 
-- Görseller elle, Gemini'de üretilir. Görsel isteyen gönderiye `gorsel_prompt` yaz, `gorsel-promptlari.md`'ye de ekle.
+- Gönderiye görsel gerekiyorsa önce `gorseller/sahne/` içine bak. Uyan bir kare varsa `gorseller/gonderi/<gonderi-id>.jpg` olarak kopyala ve `gorsel` alanına yaz.
+- Uyan kare yoksa görsel elle, Gemini'de üretilir. Gönderiye `gorsel_prompt` yaz, `gorsel-promptlari.md`'ye de ekle.
 - Prompt'larda **"Fil" adını asla yazma**; Gemini fil gibi bir adam çiziyor. Görünüşünü tarif et.
 - Görsele yazı koydurma; Gemini Türkçe yazıyı bozuyor. Prompt'un sonuna "no text" ekle.
 - Stil: 2045, Cyberpunk RED, neon, kirli sokaklar. Prompt'lar İngilizce.
