@@ -10,9 +10,9 @@ Konser gecesi karesi (`gorseller/sahne/konser-gecesi.jpg`) kullanıldı.
 
 ## Profil fotoğrafları
 
-Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, piranalar, cemil, balbocegi, joey, batu, caka, polis.
+Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis.
 
-Sadece bu ikisi eksik. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare olsun.
+Eksik olanlar aşağıda. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare olsun.
 
 ### davetsiz
 
@@ -21,3 +21,11 @@ Square abstract avatar, a glitching empty silhouette made of corrupted pixels an
 ### cc-tv
 
 Square minimal news channel emblem, glowing cyan broadcast signal icon over a dark cyberpunk city skyline, no text
+
+### smash
+
+Square glossy product logo shot of a sleek neon-pink inhaler puffing pink smoke shaped like a curly mustache, bright yellow and hot pink background, loud retro-futuristic commercial style, no text
+
+### reboot
+
+Square calm wellness logo, a soft mint-green circular reset symbol made of gentle mist over a pale teal gradient, peaceful clinic aesthetic in a cyberpunk city, no text

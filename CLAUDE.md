@@ -22,10 +22,10 @@ Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, o
 
 - `data/hesaplar.json`: NPC hesapları
 - `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
-- `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, piranalar, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
+- `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
 - `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.jpg` ya da `.png`)
 - `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). Fragman kareleri de dahil hepsi serbestçe kullanılabilir; görsellerin kanona birebir uyması gerekmez.
-- `kanon.md`: oyunda olanlar. Yapay zekânın tek bilgi kaynağı.
+- `kanon.md`: oynanan seanslar ve kampanya sitesindeki videoların özeti. Ajanların bilgi kaynağı.
 - `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
 - `.claude/agents/`: her NPC için bir ajan
 - `.claude/commands/seans.md`: `/seans` komutu
@@ -52,10 +52,16 @@ Gönderi:
 
 ## Kanon kuralları (en önemli kısım)
 
-1. Yeni olay, ipucu ya da sır uydurma. Sadece `kanon.md`'deki olaylara tepki ver, renk kat. Hikâyeyi Yiğit yazıyor.
-2. Gizemleri çözme. Hacker'ın kimliği, cenaze işindeki ceset gibi konularda kimse bildiğinden fazlasını söylemez.
-3. Herkes sadece kendi karakterinin bilebileceğini bilir. `kanon.md`'de "halka açık" ve "sadece işin içindekiler" ayrımı var, ona uy.
-4. Emin olmadığın gönderiyi atma.
+1. Kaynak `kanon.md`: oynanan seanslar ve kampanya sitesindeki bütün videolar (Previously bölümleri, İki Gün, fragmanlar, reklamlar). Hikâyeyi Yiğit yazıyor; partiyi ilgilendiren yeni büyük bir olay ya da ipucu uydurma.
+2. Adı geçen herkes kendi hayatından da gönderi atabilir: günlük hayatı, işi, dertleri ve kanondaki olaylar hakkındaki fikirleri.
+3. Sırlar sızabilir. Gizli işler dedikodu olarak yayılabilir, işin eğlencesi de burada. `kanon.md`'deki "halka açık" ve "ilk elden bilenler" ayrımı sadece kimin ilk elden bildiğini gösterir.
+4. Gizemleri çözme: hacker'ın kimliği, Hanako Takata'nın kim olduğu, Batu'nun trende ne aradığı gibi konularda kimse cevabı vermez.
+5. CC-TV şehir haberlerini serbestçe uydurabilir ve kanondaki her olayı haberleştirebilir.
+
+## Reklamlar
+
+- Smash ve ReBoot'un kendi hesapları var, reklam gönderisi atarlar. Reklam ve kampanya uydurmak serbest.
+- Birbirlerine sallayabilirler. ReBoot özellikle Smash'in reklamlarının altına iğneleyici yorum atar.
 
 ## Görsel kuralları
 
