@@ -4,7 +4,7 @@
 
 ## Gönderi görselleri
 
-### s01-001 (CC Haber): tamam
+### s01-001 (CC-TV): tamam
 
 Konser gecesi karesi (`gorseller/sahne/konser-gecesi.jpg`) kullanıldı.
 
@@ -18,6 +18,6 @@ Sadece bu ikisi eksik. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare ols
 
 Square abstract avatar, a glitching empty silhouette made of corrupted pixels and static, deep purple and black, no face, no text
 
-### cc-haber
+### cc-tv
 
 Square minimal news channel emblem, glowing cyan broadcast signal icon over a dark cyberpunk city skyline, no text
