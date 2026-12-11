@@ -24,7 +24,7 @@ Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, o
 - `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
 - `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, piranalar, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
 - `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.jpg` ya da `.png`)
-- `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). `mehmet-pirana-partisi.jpg` 3. bölüm fragmanından, henüz oynanmamış olabilir; kanonda yoksa kullanma.
+- `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). Fragman kareleri de dahil hepsi serbestçe kullanılabilir; görsellerin kanona birebir uyması gerekmez.
 - `kanon.md`: oyunda olanlar. Yapay zekânın tek bilgi kaynağı.
 - `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
 - `.claude/agents/`: her NPC için bir ajan
