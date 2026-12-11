@@ -73,6 +73,10 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - **Smash:** Bir inhaler markası. Reklamda pembe duman bıyık şekline giriyor. Sloganları "Constant City'nin nefesi" ve "Constant City'nin tadı". Küçük yazıları: "Smash bağımlılık yapabilir. Rockçılara tavsiye edilmez. Sibernetik kol garantisi kapsamında değildir. Bölünmüş kişiliklere satılmaz."
 - **ReBoot:** Constant City Sağlık Kooperatifi'nin bağımlılık programı. Reklamda Mehmet'e benzeyen uzun saçlı bir hasta inhalerini hüzünle teslim edip huzura eriyor. Slogan: "Kafanızı sıfırlayın." Fiyat: "SADECE 1000 eb". Küçük yazı: "Yan etkiler arasında huzur, sakinlik ve hafif sıkılma görülebilir."
 
+## Şehrin müziği
+
+- **NEON KİRAZ:** Constant City'nin dört kişilik pop kız grubu. İlk single'ı "Şifresi Sensin" (aşk, eğlence, gece hayatı; nakarat: "Sabaha kadar! Constant City, yak ışıkları"). Şarkıda rockerboy'lara ufak bir laf var: "Rockerboy'lar kızgın, bağırsın dursunlar". Şarkı CityNet'te, grubun gönderisinde çalıyor.
+
 ## Karakter videoları
 
 - **Aldacı:** Gece bir askeri üste, siyah zırh ve koyu gözlükle krom kolunu gösteriyor.

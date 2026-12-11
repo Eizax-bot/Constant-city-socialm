@@ -25,6 +25,7 @@ Cyberpunk RED masamızın geçtiği Constant City (yıl 2045) için X benzeri, o
 - `data/gonderiler.json`: tüm gönderiler. Sona eklenen en yenisidir; akış bu sıraya göre, en yeni üstte.
 - `gorseller/avatar/`: profil fotoğrafları (`<hesap-id>.jpg` ya da `.png`). Kampanya sitesinden gelenler hazır: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis. Yeni hesap açarken buradaki dosyayı `avatar` alanına yaz.
 - `gorseller/gonderi/`: gönderi görselleri (`<gonderi-id>.jpg` ya da `.png`)
+- `ses/`: gönderilerde çalan şarkılar (mp3)
 - `gorseller/sahne/`: videolardan alınmış hazır sahne kareleri (konser gecesi, tren soygunu, tünelde Aldacı ile Akbaba, iki gün, karakter kareleri). Fragman kareleri de dahil hepsi serbestçe kullanılabilir; görsellerin kanona birebir uyması gerekmez.
 - `kanon.md`: oynanan seanslar ve kampanya sitesindeki videoların özeti. Ajanların bilgi kaynağı.
 - `gorsel-promptlari.md`: Gemini'de üretilecek görsellerin prompt listesi
@@ -50,6 +51,7 @@ Gönderi:
 - `yanit_to`: yanıtsa ana gönderinin id'si
 - `gorsel`: dosya yolu; görsel eklenince doldurulur
 - `gorsel_prompt`: görsel istenen gönderide Gemini prompt'u
+- `ses` (isteğe bağlı): gönderide şarkı çalar çıkar. `{"dosya": "ses/<ad>.mp3", "ad": "Şarkı adı", "sure": "2:53"}`. Sanatçı adı hesabın adından gelir; farklıysa `"sanatci"` ekle.
 
 ## Kanon kuralları (en önemli kısım)
 

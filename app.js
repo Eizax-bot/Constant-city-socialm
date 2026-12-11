@@ -68,6 +68,75 @@
   var IKON_YENIDEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h13a4 4 0 014 4v1M17 20l4-4-4-4M21 16H8a4 4 0 01-4-4v-1"/></svg>';
   var IKON_BEGENI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>';
 
+  /* ---------- müzik çalar ---------- */
+  // Tek bir ses nesnesi: sayfa değişse de şarkı çalmaya devam eder.
+
+  var calar = new Audio();
+  calar.preload = 'none';
+  var calanDosya = null;
+
+  var IKON_CAL = '<svg class="i-cal" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>';
+  var IKON_DUR = '<svg class="i-dur" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>';
+
+  function sure(sn) {
+    sn = Math.max(0, Math.floor(sn || 0));
+    var d = Math.floor(sn / 60), s = sn % 60;
+    return d + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  function calarHTML(ses, h) {
+    return '' +
+      '<div class="player" data-ses="' + esc(ses.dosya) + '">' +
+        '<button class="pl-btn" type="button" aria-label="Çal">' + IKON_CAL + IKON_DUR + '</button>' +
+        '<div class="pl-info">' +
+          '<div class="pl-title">' + esc(ses.ad || 'Şarkı') + '</div>' +
+          '<div class="pl-sub">' + esc(ses.sanatci || h.ad) + '</div>' +
+          '<div class="pl-bar" role="slider" aria-label="Şarkıda ilerle"><i></i></div>' +
+          '<div class="pl-time"><span class="pl-cur">0:00</span>' +
+            '<span class="pl-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>' +
+            '<span class="pl-dur">' + esc(ses.sure || '') + '</span></div>' +
+        '</div>' +
+      '</div>';
+  }
+
+  function calarGuncelle() {
+    var oynuyor = calanDosya && !calar.paused;
+    var oran = calar.duration ? calar.currentTime / calar.duration : 0;
+    var els = app.querySelectorAll('.player');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      var bu = el.getAttribute('data-ses') === calanDosya;
+      el.classList.toggle('playing', !!(bu && oynuyor));
+      el.querySelector('.pl-btn').setAttribute('aria-label', bu && oynuyor ? 'Durdur' : 'Çal');
+      el.querySelector('.pl-bar i').style.width = (bu ? oran * 100 : 0) + '%';
+      el.querySelector('.pl-cur').textContent = bu ? sure(calar.currentTime) : '0:00';
+      if (bu && calar.duration) el.querySelector('.pl-dur').textContent = sure(calar.duration);
+    }
+  }
+
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'ended'].forEach(function (ev) {
+    calar.addEventListener(ev, calarGuncelle);
+  });
+
+  app.addEventListener('click', function (e) {
+    var pl = e.target.closest && e.target.closest('.player');
+    if (!pl) return;
+    var dosya = pl.getAttribute('data-ses');
+
+    if (e.target.closest('.pl-btn')) {
+      if (calanDosya !== dosya) { calanDosya = dosya; calar.src = dosya; }
+      if (calar.paused) calar.play().catch(function () {}); else calar.pause();
+      calarGuncelle();
+      return;
+    }
+
+    var bar = e.target.closest('.pl-bar');
+    if (bar && calanDosya === dosya && calar.duration) {
+      var r = bar.getBoundingClientRect();
+      calar.currentTime = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * calar.duration;
+    }
+  });
+
   function yanitSayisi(g) {
     var n = 0;
     for (var i = 0; i < gonderiler.length; i++) if (gonderiler[i].yanit_to === g.id) n++;
@@ -96,6 +165,7 @@
       gorsel = '<figure class="media"><img src="' + esc(g.gorsel) + '" alt="" loading="lazy" ' +
         'onerror="this.parentNode.remove()"></figure>';
     }
+    if (g.ses && g.ses.dosya) gorsel += calarHTML(g.ses, h);
 
     return '' +
       '<article class="' + cls + '" style="--c:' + esc(h.renk || '#888') + '" id="g-' + esc(g.id) + '">' +
@@ -157,6 +227,7 @@
     });
     html += '<div class="feed-end">// akışın sonu //</div></div>';
     app.innerHTML = html;
+    calarGuncelle();
     window.scrollTo(0, feedScroll);
   }
 
@@ -197,6 +268,7 @@
       html += '</div>';
     }
     app.innerHTML = html;
+    calarGuncelle();
     window.scrollTo(0, 0);
   }
 

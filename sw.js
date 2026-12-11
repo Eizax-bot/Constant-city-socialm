@@ -1,10 +1,10 @@
 /* CityNet service worker. Uygulama dosyalarını değiştirince SURUM'ü artır. */
-var SURUM = 'citynet-v1';
+var SURUM = 'citynet-v2';
 var KABUK = [
   './',
   'index.html',
-  'style.css?v=1',
-  'app.js?v=1',
+  'style.css?v=2',
+  'app.js?v=2',
   'manifest.json',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -46,6 +46,9 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== location.origin) return;
+
+  // Şarkılar: tarayıcıya bırak. Telefonlar sesi parça parça (Range) ister, önbellekten tam dosya verilirse çalmaz.
+  if (/\.(mp3|m4a|ogg|wav)$/i.test(url.pathname)) return;
 
   // Veri ve sayfanın kendisi: önce internet, yoksa önbellek. Yeni gönderiler hemen görünsün.
   if (url.pathname.indexOf('/data/') !== -1 || req.mode === 'navigate') {

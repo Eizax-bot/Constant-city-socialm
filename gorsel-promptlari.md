@@ -39,4 +39,4 @@ Eksik olanlar aşağıda. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare 
 Square abstract avatar, a glitching empty silhouette made of corrupted pixels and static, deep purple and black, no face, no text
 
 
-Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi. CC-TV logosu elle çizildi.
+Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi. CC-TV logosu elle çizildi. NEON KİRAZ'ın neon kiraz logosu da elle çizildi; istersen Gemini'nin şarkıyla ürettiği kapak görseliyle değiştirilebilir.

@@ -406,5 +406,70 @@
     "gorsel_prompt": null,
     "begeni": 134,
     "yeniden": 11
+  },
+  {
+    "id": "s02-030",
+    "hesap": "neon-kiraz",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 22:00",
+    "metin": "YENİ SINGLE ÇIKTI 🍒💋\n\nŞİFRESİ SENSİN\n\nBu gece kimse eve gitmiyor. Son metro kaçtı, kimin umrunda. Sabaha kadar, Constant City! 💗",
+    "yanit_to": null,
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 48700,
+    "yeniden": 12400,
+    "ses": {
+      "dosya": "ses/sifresi-sensin.mp3",
+      "ad": "Şifresi Sensin",
+      "sure": "2:53"
+    }
+  },
+  {
+    "id": "s02-031",
+    "hesap": "ayhan",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 22:14",
+    "metin": "İkinci kıtada \"Rockerboy'lar kızgın\" diyorlar. Bize laf atıyorlar herhalde. Yani Mehmet'e. Grupta bir de gitarist olduğunu bilen yok zaten, neyse, alıştık 🙂🎸\n\nAma nakarat güzelmiş. Üç kere dinledim.",
+    "yanit_to": "s02-030",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 38,
+    "yeniden": 2
+  },
+  {
+    "id": "s02-032",
+    "hesap": "smash",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 22:20",
+    "metin": "SABAHA KADAR MI?! O ZAMAN NEFES LAZIM!! 💨💗 Bu gece her kulüpte NEON KİRAZ çalarken bir SMASH! çek, nakaratı TÜM ŞEHİR duysun!\n\n*Smash ses telini garanti etmez. Nakarattan sonraki kalp çarpıntısı şarkıdandır, bizden değil.",
+    "yanit_to": "s02-030",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 2100,
+    "yeniden": 310
+  },
+  {
+    "id": "s02-033",
+    "hesap": "reboot",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 22:31",
+    "metin": "Şarkı sabaha kadar sürer. İnhalerin etkisi sürmez. 🫧\nSabah olunca biz yine buradayız. Kafanızı sıfırlayın. SADECE 1000 eb. 🌿\n\n*Yan etkiler arasında huzur, sakinlik ve nakaratı mırıldanma görülebilir.",
+    "yanit_to": "s02-032",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 640,
+    "yeniden": 85
+  },
+  {
+    "id": "s02-034",
+    "hesap": "melda",
+    "seans": 2,
+    "zaman": "Üç gün sonra, 23:05",
+    "metin": "Kızlar, bu şarkıyı barımda canlı söylemek isterseniz kapım açık. Depozito peşin, ekran sigortası ayrıca. Son çalan grup ekranımı hacklettirdi.",
+    "yanit_to": "s02-030",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 520,
+    "yeniden": 64
   }
 ]

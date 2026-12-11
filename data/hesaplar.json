@@ -14,5 +14,6 @@
   {"id": "reboot", "ad": "ReBoot", "kullanici": "reboot.cc", "bio": "Kafanızı sıfırlayın. Constant City Sağlık Kooperatifi.", "avatar": "gorseller/avatar/reboot.jpg", "renk": "#7de0c2", "dogrulanmis": true},
   {"id": "aldaci", "ad": "Aldacı", "kullanici": "aldaci", "bio": "Solo. Krom kol, sağlam söz. İş bende.", "avatar": "gorseller/avatar/aldaci.jpg", "renk": "#5aa9ff", "dogrulanmis": false},
   {"id": "mehmet", "ad": "Mehmet", "kullanici": "mehmet_atesbocekleri", "bio": "Ateşböcekleri 🔥 solist | Herkesin bir hikâyesi var. Benimkini şehir ezberleyecek.", "avatar": "gorseller/avatar/mehmet.jpg", "renk": "#ffd23f", "dogrulanmis": true},
-  {"id": "akbaba", "ad": "Akbaba", "kullanici": "akbaba", "bio": "🦅🔧🤟", "avatar": "gorseller/avatar/akbaba.jpg", "renk": "#9bbf6a", "dogrulanmis": false}
+  {"id": "akbaba", "ad": "Akbaba", "kullanici": "akbaba", "bio": "🦅🔧🤟", "avatar": "gorseller/avatar/akbaba.jpg", "renk": "#9bbf6a", "dogrulanmis": false},
+  {"id": "neon-kiraz", "ad": "NEON KİRAZ", "kullanici": "neonkiraz", "bio": "Dört kız, bir şehir, sabaha kadar. 🍒\nYeni single: Şifresi Sensin", "avatar": "gorseller/avatar/neon-kiraz.jpg", "renk": "#ff2e63", "dogrulanmis": true}
 ]
