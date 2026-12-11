@@ -38,8 +38,5 @@ Eksik olanlar aşağıda. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare 
 
 Square abstract avatar, a glitching empty silhouette made of corrupted pixels and static, deep purple and black, no face, no text
 
-### cc-tv
 
-Square minimal news channel emblem, glowing cyan broadcast signal icon over a dark cyberpunk city skyline, no text
-
-Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi.
+Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi. CC-TV logosu elle çizildi.
