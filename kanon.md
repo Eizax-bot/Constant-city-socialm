@@ -43,6 +43,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - Üç Pirana konteynerin duvarına grafiti yaptı. Pirana lideri: "Sprey bizde, parti bizde, sesini kes, kal evinde!"
 - Kavga çıktı: bir Pirana Mehmet'i neredeyse bayılana kadar boğdu, Aldacı bir Pirana'yı vurup öldürdü, diğer ikisi kaçtı.
 - Piranalar sonra konteyner evi dağıttı. Husumetleri Aldacı'yla; Mehmet'le dertleri yok.
+- Mehmet, Smash'ten 10 tane sipariş etti, parasını ödedi ama kargo gelmedi. Yiğit'e göre kargo 8 ay sonra gelecek; Smash de CityNet'te teslimatın 8 ay süreceğini söyledi.
 
 ### İlk elden bilenler
 
