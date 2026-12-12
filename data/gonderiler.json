@@ -813,5 +813,29 @@
     "gorsel_prompt": null,
     "begeni": 131,
     "yeniden": 14
+  },
+  {
+    "id": "s02-063",
+    "hesap": "mehmet",
+    "seans": 2,
+    "zaman": "Altı gün sonra, 11:40",
+    "metin": "96'LIK GECE PAKETİ Mİ?!?! 😤 BEN 10 TANE İSTEDİM!!! ON!!! O BİLE HÂLÂ GELMEDİ!!! 💨\n\nVOLTA'YLA MATEMATİK YARIŞINA GİRECEĞİNİZE BENİM SİPARİŞİMİ SAYIN!!! PARASI ÖDENDİ, DUMAN YOK, BIYIK YOK, HİÇBİR ŞEY YOK!!! 😱\n\n\"SON METRODAN İLK METROYA\" diyorsunuz, BENİM SİPARİŞİM HİÇBİR METROYA BİNMEMİŞ!!! 🚇\n\nKüçük yazınızda \"ROCKÇILARA TAVSİYE EDİLMEZ\" yazıyordu, şaka sanmıştım... ROCKÇIYA TESLİMAT DA MI YOK?!?! BU AYRIMCILIK!!! SİSTEM BU İŞTE, SİSTEM!!! 🔥🎸\n\nCONSTANT CITY'NİN NEFESİ, BENİM NEFESİM NEREDE?!?! 🤘\n\n*Bu bir müşteri şikâyetidir. Acil değildir. ÇOK ACİLDİR.\n*Sipariş bu gece gelmezse Ateşböcekleri'nin yeni şarkısının adı belli: \"PEMBE BIYIK YALANCI\".",
+    "yanit_to": "s02-049",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 2870,
+    "yeniden": 495
+  },
+  {
+    "id": "s02-064",
+    "hesap": "smash",
+    "seans": 2,
+    "zaman": "Altı gün sonra, 11:52",
+    "metin": "MEHMET!!! EN SADIK NEFESİMİZ!!! 💨💗\n\nSİPARİŞİNİ SAYDIK: 10!!! DOĞRU!!! PARASI ÖDENMİŞ, ADININ ÜSTÜNDE PEMBE KURDELEYLE DURUYOR!!!\n\nTAHMİNİ TESLİMAT: 8 AY!!! 🎉\n\nNEDEN Mİ?! CC-TV SÖYLEDİ: SATIŞLAR %300 ARTTI!!! KUYRUK DA %300 UZADI!!! BU ŞEHİRDE HERKES NEFES İSTİYOR, SEN DE SIRADASIN!!! 💨\n\nAYRIMCILIK YOK!!! KÜÇÜK YAZIDA \"ROCKÇILARA TAVSİYE EDİLMEZ\" YAZIYOR, \"ROCKÇILARA TESLİM EDİLMEZ\" YAZMIYOR!!! ARADAKİ FARK TAM 8 AY!!!\n\nMATEMATİĞİNİ DE YAPTIK: 8 AY = 240 GECE. 240 GECE x 96 = 23.040 NEFES!!! SEN 10 SMASH BEKLEMİYORSUN, 23.040 NEFESLİK HEYECAN BİRİKTİRİYORSUN!!! BU BİR GECİKME DEĞİL, BİR YATIRIM!!! 💗\n\n\"PEMBE BIYIK YALANCI\" MI?! İÇİNDE \"PEMBE BIYIK\" GEÇİYOR = BEDAVA REKLAM!!! TEŞEKKÜRLER!!! KUTU GELDİĞİ GÜN NAKARATINI BERABER SÖYLERİZ!!! 🎸\n\nSMASH! CONSTANT CITY'NİN NEFESİ!!! SENİNKİ DE YOLDA!!! 💨\n\n*Teslim süresi 8 aydır. BÜYÜK HARF ve ünlem süreyi kısaltmaz.\n*Smash Ekspres bir ürün adıdır, teslimat hızı değildir.\n*Bekleme süresince nefesinizi tutmayınız. Bu bir slogandı.\n*8 ay içinde ReBoot'a yazılırsanız siparişiniz yine de gelir. Kafanızı sıfırlarsınız, kutu sıfırlanmaz.",
+    "yanit_to": "s02-063",
+    "gorsel": null,
+    "gorsel_prompt": null,
+    "begeni": 6800,
+    "yeniden": 1490
   }
 ]
