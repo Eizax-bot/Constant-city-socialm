@@ -72,6 +72,10 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 - **CC-TV:** Şehrin haber kanalı, 7/24 yayında. Spikeri aşırı enerjik, abartılı neşeli, sahte TV gülümsemeli. Alt bantta bir başlık: "Smash satışları %300 arttı."
 - **Smash:** Bir inhaler markası. Reklamda pembe duman bıyık şekline giriyor. Sloganları "Constant City'nin nefesi" ve "Constant City'nin tadı". Küçük yazıları: "Smash bağımlılık yapabilir. Rockçılara tavsiye edilmez. Sibernetik kol garantisi kapsamında değildir. Bölünmüş kişiliklere satılmaz."
 - **ReBoot:** Constant City Sağlık Kooperatifi'nin bağımlılık programı. Reklamda Mehmet'e benzeyen uzun saçlı bir hasta inhalerini hüzünle teslim edip huzura eriyor. Slogan: "Kafanızı sıfırlayın." Fiyat: "SADECE 1000 eb". Küçük yazı: "Yan etkiler arasında huzur, sakinlik ve hafif sıkılma görülebilir."
+- **VOLTA:** Enerji içeceği. Asit yeşili kutu, şimşek logosu. Slogan: "Uyku zayıflar içindir." Gece piyasası için Smash'le kapışıyor.
+- **OtoPilot:** Sürücüsüz robot taksi şirketi. Kibar, kurumsal yapay zekâ sesi. Slogan: "Şoför yok. Bahşiş yok. Kaza… nadiren." İnsan şoförleri, özellikle Çaka Çüko'yu, gereksiz buluyor.
+- **Krom Klinik:** Parlak, pahalı, lisanslı sibernetik merkezi. Slogan: "Bir kol al, ikincisi yarı fiyatına." İnsanlık kaybından bahsetmeyi sevmiyor.
+- **Hayat Hattı:** Abonelikli zırhlı ambulans servisi. Slogan: "Abone değilseniz, iyi şanslar." Her olaydan sonra gönderi atıyor.
 
 ## Şehrin müziği
 

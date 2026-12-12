@@ -28,6 +28,22 @@ Backstage dressing room of a grimy 2045 cyberpunk dive bar, cracked vanity mirro
 
 Cluttered 2045 cyberpunk nomad garage at night, a heavily modified muscle car with its hood open and a burnt clutch plate lying on an oil-stained workbench, scattered spare parts and tools, a tall bald bearded man in a leather vest with tattooed arms standing with crossed arms, orange work lights mixed with dim neon, gritty Cyberpunk RED style, no text
 
+### s02-038 (Hayat Hattı): bekliyor
+
+Heavily armored white and black ambulance van in a rain-soaked 2045 cyberpunk city street at night, reinforced plating, bulletproof windows, red and blue emergency light bars glowing, two medics in tactical body armor stepping out with sleek medkits, in the background a civilian lying on the wet pavement being ignored, neon signs reflecting in puddles, cold corporate advertising photo, gritty Cyberpunk RED style, no text
+
+### s02-040 (Krom Klinik): bekliyor
+
+Luxurious sterile 2045 cybernetics clinic showroom, a polished mirror-chrome cybernetic arm displayed on a white marble pedestal under a soft spotlight like a luxury watch, an identical second arm on a smaller pedestal beside it, an immaculate smiling receptionist in a white high-collar uniform with elegant chrome fingers gesturing toward the display, floor-to-ceiling window behind showing a rain-soaked neon city in cyan and pink, cool white and icy blue light, glossy high-end commercial photography, Cyberpunk RED aesthetic, no text
+
+### s02-042 (OtoPilot): bekliyor
+
+Sleek 2045 cyberpunk driverless robotaxi gliding through a rain-soaked neon street at night, polished white and chrome body with a glowing teal light strip, the driver's seat visibly empty through the glass, a calm passenger reclining in the back seat, an elevated train pulling away from a crowded station in the background, pink and cyan neon reflections on wet asphalt, clean glossy corporate advertisement photography, Cyberpunk RED aesthetic, no logos, no text
+
+### s02-044 (VOLTA): bekliyor
+
+Aggressive 2045 cyberpunk energy drink advertisement, an acid-green aluminum can with a jagged lightning bolt logo crackling with electric arcs, gripped in a raised chrome cybernetic fist on a rain-soaked neon street at 4 AM, blurred night-shift workers, a taxi driver leaning on his car and a sweaty runner in the background, harsh acid green and electric yellow light cutting through a fading pink haze, glossy high-contrast commercial photography, Cyberpunk RED aesthetic, no text
+
 ## Profil fotoğrafları
 
 Kampanya sitesindeki portreler `gorseller/avatar/` içine kondu: aldaci, mehmet, akbaba, fil, melda, ayhan, mor-minder, cemil, balbocegi, joey, batu, caka, polis.
@@ -39,4 +55,4 @@ Eksik olanlar aşağıda. `gorseller/avatar/<hesap-id>.jpg` olarak kaydet, kare 
 Square abstract avatar, a glitching empty silhouette made of corrupted pixels and static, deep purple and black, no face, no text
 
 
-Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi. CC-TV logosu elle çizildi. NEON KİRAZ'ın neon kiraz logosu da elle çizildi; istersen Gemini'nin şarkıyla ürettiği kapak görseliyle değiştirilebilir.
+Smash ve ReBoot'un profil fotoğrafları Gemini'de üretilip eklendi. CC-TV logosu elle çizildi. NEON KİRAZ'ın neon kiraz logosu da elle çizildi; istersen Gemini'nin şarkıyla ürettiği kapak görseliyle değiştirilebilir. VOLTA, OtoPilot, Krom Klinik ve Hayat Hattı logoları da elle çizildi.

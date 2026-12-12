@@ -47,7 +47,7 @@ Gönderi:
 ```
 
 - `id`: `s<seans>-<sıra>`, örn. `s03-007`
-- `zaman`: oyun içi serbest metin
+- `zaman`: oyun içi serbest metin. Ekranda şimdilik sadece saat görünür (örn. "Üç gün sonra, 22:00" → 22:00); gün kısmını yine de yaz, ileride tarih olarak eklenecek.
 - `yanit_to`: yanıtsa ana gönderinin id'si
 - `gorsel`: dosya yolu; görsel eklenince doldurulur
 - `gorsel_prompt`: görsel istenen gönderide Gemini prompt'u
@@ -64,8 +64,8 @@ Gönderi:
 
 ## Reklamlar
 
-- Smash ve ReBoot'un kendi hesapları var, reklam gönderisi atarlar. Reklam ve kampanya uydurmak serbest.
-- Birbirlerine sallayabilirler. ReBoot özellikle Smash'in reklamlarının altına iğneleyici yorum atar.
+- Markaların kendi hesabı ve ajanı var, reklam gönderisi atarlar: Smash, ReBoot, VOLTA, OtoPilot, Krom Klinik, Hayat Hattı. Reklam ve kampanya uydurmak serbest.
+- Birbirlerine ve karakterlere sallayabilirler. ReBoot özellikle Smash'in reklamlarının altına iğneleyici yorum atar. VOLTA gece piyasası için Smash'le kapışır. OtoPilot, Çaka Çüko gibi insan şoförleri gereksiz bulur. Krom Klinik ve Hayat Hattı şehirde biri yaralandığında fırsatı kaçırmaz.
 
 ## Görsel kuralları
 

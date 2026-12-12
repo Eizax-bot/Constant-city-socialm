@@ -68,6 +68,16 @@
   var IKON_YENIDEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4M3 8h13a4 4 0 014 4v1M17 20l4-4-4-4M21 16H8a4 4 0 01-4-4v-1"/></svg>';
   var IKON_BEGENI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>';
 
+  /* ---------- saat ---------- */
+  // Gönderide şimdilik sadece saat görünür. `zaman` alanındaki gün bilgisi ("Üç gün sonra" gibi) veride duruyor, ileride tarih eklenecek.
+  function saat(z) {
+    z = String(z || '');
+    var m = z.match(/(\d{1,2})[:.](\d{2})/);
+    if (m) return (m[1].length < 2 ? '0' : '') + m[1] + ':' + m[2];
+    if (/gece yar[ıi]s[ıi]/i.test(z)) return '00:00';
+    return '';
+  }
+
   /* ---------- müzik çalar ---------- */
   // Tek bir ses nesnesi: sayfa değişse de şarkı çalmaya devam eder.
 
@@ -204,7 +214,7 @@
             (h.dogrulanmis ? TIK : '') +
             '<a class="handle" href="' + link + '">@' + esc(h.kullanici) + '</a>' +
           '</header>' +
-          '<div class="post-time">' + esc(g.zaman) + '</div>' +
+          (saat(g.zaman) ? '<div class="post-time">' + saat(g.zaman) + '</div>' : '') +
           etiket +
           '<p class="text">' + esc(g.metin) + '</p>' +
           gorsel +
