@@ -80,6 +80,7 @@ Ajanların bilgi kaynağı. İki tür kaynak var:
 ## Şehrin müziği
 
 - **NEON KİRAZ:** Constant City'nin dört kişilik pop kız grubu. İlk single'ı "Şifresi Sensin" (aşk, eğlence, gece hayatı; nakarat: "Sabaha kadar! Constant City, yak ışıkları"). Şarkıda rockerboy'lara ufak bir laf var: "Rockerboy'lar kızgın, bağırsın dursunlar". Şarkı CityNet'te, grubun gönderisinde çalıyor.
+- **Rastavrit:** Piranaların reggae grubu. Adı "Rasta" ile "istavrit"ten geliyor. İlk single'ı "Kravatlı Köpekbalığı" (liman, kaçakçılık, rüşvet, "ağ hep küçük balığa atılır"; nakarat: "Büyük balık, büyük balık"). Şarkı CityNet'te, grubun gönderisinde çalıyor.
 
 ## Karakter videoları
 
