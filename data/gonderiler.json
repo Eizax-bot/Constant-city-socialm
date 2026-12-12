@@ -516,7 +516,7 @@
     "zaman": "Dört gün sonra, 08:00",
     "metin": "CONSTANT CITY. Hayat Hattı artık CityNet'te. 🚑\n\nBu hafta şehirde bir ekran hacklendi, bir konteyner dağıtıldı, bir tren soyuldu, bir hayran barın zemininde sabahladı. Kimse bizi aramadı. Çünkü kimse abone değildi.\n\nPaketlerimiz:\nBRONZ (250 eb/ay): 30 dakikada müdahale. Bandaj dahil.\nGÜMÜŞ (800 eb/ay): 12 dakika. Zırhlı araç, iki sağlıkçı.\nALTIN (3.000 eb/ay): 4 dakika. Çatışma bölgesinden tahliye, silahlı refakat, ambulansta kendi çalma listeniz.\nPLATİN: Siz aramadan geliriz. Nasıl bildiğimizi sormayın.\n\nAbonelere her şey. Abone olmayanlara broşür.\nAbone değilseniz, iyi şanslar.\n\n*Bronz paket kurşun yaralarını kapsamaz. Bekleme süreleri trafik, barikat ve çatışma yoğunluğuna göre değişebilir. Konserler \"yüksek riskli etkinlik\" sayılır, ek ücrete tabidir. Kendi kendinize verdiğiniz zararlar (bardağı kafayla karşılamak dahil) kapsam dışıdır. Abonelik ölüm halinde askıya alınır, ücreti alınmaya devam eder.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s02-038.jpg",
     "gorsel_prompt": "Heavily armored white and black ambulance van in a rain-soaked 2045 cyberpunk city street at night, reinforced plating, bulletproof windows, red and blue emergency light bars glowing, two medics in tactical body armor stepping out with sleek medkits, in the background a civilian lying on the wet pavement being ignored, neon signs reflecting in puddles, cold corporate advertising photo, gritty Cyberpunk RED style, no text",
     "begeni": 3400,
     "yeniden": 820
@@ -540,7 +540,7 @@
     "zaman": "Dört gün sonra, 10:00",
     "metin": "Constant City, tanışalım. ✨\n\nBu hafta şehirde ekranlar hacklendi, bardaklar uçtu, konteynerler dağıldı, bir tren soyuldu. Şehir sertleşiyor. Siz neden hâlâ etten ibaretsiniz?\n\nKrom Klinik artık CityNet'te. Lisanslı cerrahlar, steril salonlar, aynalı bekleme odası ve size yakışan krom. 🦾\n\nAÇILIŞA ÖZEL:\n• Bir kol al, ikincisi yarı fiyatına.\n• Eski kolunu getir, %20 indirim kap. Kolun hâlâ üstündeyse onu da biz hallederiz.\n• 36 aya varan taksit. İlk taksit, ilk yeni refleksinizden sonra.\n• Krom Kart sadakat programı: her implantta puan, 10 puanda bir göz kapağı bizden.\n\nEtiniz yorulur. Krom yorulmaz.\nKrom Klinik: Parlayan sizsiniz. ✨\n\n*Kampanya stoklarla ve vücudunuzdaki boş yerle sınırlıdır.\n*Hafif insanlık kaybı (bkz. \"duygusal verimlilik artışı\") görülebilir. Ayrıntılar sözleşmenin 47. sayfasında, 3 punto.\n*Garanti; implantın Smash, hareket eden trenler ya da hacklenmiş ekranlarla temasında geçersizdir.\n*Yan etkiler arasında soğuk parmaklar, kapı dedektörlerinde ötme ve annenizi tanımakta hafif gecikme görülebilir.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s02-040.jpg",
     "gorsel_prompt": "Luxurious sterile 2045 cybernetics clinic showroom, a polished mirror-chrome cybernetic arm displayed on a white marble pedestal under a soft spotlight like a luxury watch, an identical second arm on a smaller pedestal beside it, an immaculate smiling receptionist in a white high-collar uniform with elegant chrome fingers gesturing toward the display, floor-to-ceiling window behind showing a rain-soaked neon city in cyan and pink, cool white and icy blue light, glossy high-end commercial photography, Cyberpunk RED aesthetic, no text",
     "begeni": 9840,
     "yeniden": 2160
@@ -564,7 +564,7 @@
     "zaman": "Dört gün sonra, 13:00",
     "metin": "Merhaba, Constant City. 🚖\n\nBiz OtoPilot, şehrin sürücüsüz taksisi. Bugün CityNet'e katıldık. Sokaklarınızda ise çoktan beri varız. Sessizce.\n\nŞoför yok. Bahşiş yok. Kaza… nadiren.\n\nBu hafta şehirde ekranlar hacklendi, bardaklar uçtu, bir tren soyuldu. Bu olayların hiçbirine bir OtoPilot aracı karışmadı. Kontrol ettik.\n\nBirkaç rakam:\nYolculuklarımızın %99,2'si hedefe ulaşır. Kalan %0,8 de bir yere ulaşır.\nYolcularımızın %96'sı bizi tavsiye ediyor. Kalan %4'e henüz ulaşılamadı.\nAraçlarımızın hiçbiri hareket eden bir trenin yanında camı indirip bağırmamıştır.\n\nSon metroyu mu kaçırdınız? Biz kaçmayız. Kapılarımız sizin güvenliğiniz için yolculuk boyunca kilitli kalır.\n\nOtoPilot. Arkanıza yaslanın. Direksiyon zaten bizde.\n\n*Rota kararları araca aittir. Daha kısa bir yol bildiğinizi düşünüyorsanız, bilmiyorsunuz.\n*Kapılar varış noktasında açılır. Varış noktasını araç onaylar.\n*Ön koltuk boş görünebilir. Lütfen onunla konuşmayın.\n*Aracınız size kibar davranmakla yükümlüdür, sizi sevmekle değil.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s02-042.jpg",
     "gorsel_prompt": "Sleek 2045 cyberpunk driverless robotaxi gliding through a rain-soaked neon street at night, polished white and chrome body with a glowing teal light strip, the driver's seat visibly empty through the glass, a calm passenger reclining in the back seat, an elevated train pulling away from a crowded station in the background, pink and cyan neon reflections on wet asphalt, clean glossy corporate advertisement photography, Cyberpunk RED aesthetic, no logos, no text",
     "begeni": 9600,
     "yeniden": 2150
@@ -588,7 +588,7 @@
     "zaman": "Dört gün sonra, 23:00",
     "metin": "⚡ CONSTANT CITY, UYAN. ⚡\n\nBU ŞEHİR GECE UYUMUYOR. SEN NİYE UYUYORSUN?!\n\nGECE VARDİYASI. SON METROYU KAÇIRANLAR. SOKAKTA NÖBET TUTAN SOLOLAR. TRENLE YARIŞAN ŞOFÖRLER. SAAT 04:00'TE EGZOZ DENEYENLER. SABAHA KADAR PİSTTEN İNMEYENLER.\n\nSİZİN İÇİN GELDİK.\n\nVOLTA. ⚡ ASİT YEŞİLİ KUTU. TEK YUDUM. SIFIR UYKU.\n\nBAZILARI SİZE NEFES SATIYOR. NEFES BEŞ DAKİKA SÜRER. VOLTAJ SABAHA KADAR. ⚡\n\nAÇILIŞA ÖZEL: GECE 00:00 İLE 06:00 ARASI İKİNCİ KUTU BEDAVA. GÜNDÜZ ALANA İNDİRİM YOK. GÜNDÜZ UYANIK OLMAK MARİFET DEĞİL.\n\nUYKU ZAYIFLAR İÇİNDİR.\nVOLTA. CONSTANT CITY'NİN RESMİ VOLTAJI. ⚡⚡⚡\n\n*VOLTA uyku ihtiyacını ortadan kaldırmaz, sadece gelecek haftaya erteler.\n*Kalp ritminiz çalan şarkının temposunu geçerse dansı değil, şarkıyı değiştirin.\n*Sibernetik implantlarla tam uyumludur. Krom kolunuz kendi kendine yumruk sıkmaya başlarsa bir kutu ara verin.\n*Uyumak isteyenler ReBoot'a gidebilir. Orada çay da ılık, hayat da.",
     "yanit_to": null,
-    "gorsel": null,
+    "gorsel": "gorseller/gonderi/s02-044.jpg",
     "gorsel_prompt": "Aggressive 2045 cyberpunk energy drink advertisement, an acid-green aluminum can with a jagged lightning bolt logo crackling with electric arcs, gripped in a raised chrome cybernetic fist on a rain-soaked neon street at 4 AM, blurred night-shift workers, a taxi driver leaning on his car and a sweaty runner in the background, harsh acid green and electric yellow light cutting through a fading pink haze, glossy high-contrast commercial photography, Cyberpunk RED aesthetic, no text",
     "begeni": 14600,
     "yeniden": 4120
